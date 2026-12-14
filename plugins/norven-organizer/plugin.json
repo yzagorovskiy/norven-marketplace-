@@ -1,30 +1,30 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "norven-organizer",
-  "version": "1.0.2",
-  "description": "MCP органайзера Norven Team — задачі, учасники проєктів, коментарі та документи.",
+  "version": "1.2.0",
+  "description": "MCP органайзера Norven Team — проєкти, задачі, статуси, учасники, коментарі, документи, вкладення та календар команди.",
   "author": {
     "name": "Norven",
-    "url": "https://api-team.norven.ua"
+    "url": "https://team.norven.ua"
   },
-  "homepage": "https://api-team.norven.ua",
+  "homepage": "https://team.norven.ua",
   "repository": "https://gitlab.com/ufc5550234/oneplace",
-  "keywords": ["norven", "organizer", "tasks", "mcp"],
+  "keywords": ["norven", "organizer", "tasks", "calendar", "documents", "mcp"],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/setup/SKILL.md",
       "interface": {
-        "displayName": "Norven Organizer",
-        "shortDescription": "Задачі та документи Norven Team",
-        "longDescription": "Підключення до MCP органайзера Norven Team: перелік проєктів і задач, створення задач, призначення учасників, коментарі та markdown-документи. Потрібен Personal Access Token (Sanctum) Norven Team.",
+        "displayName": "Norven Team Organizer",
+        "shortDescription": "Задачі, документи та календар Norven Team у ChatGPT, Codex і Claude",
+        "longDescription": "Підключення до MCP органайзера Norven Team: робоче зведення, проєкти та задачі, створення й оновлення задач, статуси, призначення учасників, коментарі, markdown-документи, вкладення та календар команди (зустрічі, переговорки, зайнятість, планування задач). OAuth через Norven Team (scopes organizer:read, organizer:write) або Personal Access Token.",
         "developerName": "Norven",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
-        "websiteURL": "https://api-team.norven.ua",
+        "websiteURL": "https://team.norven.ua",
         "defaultPrompt": [
-          "Покажи мої відкриті задачі в Norven Organizer.",
+          "Покажи моє робоче зведення та відкриті задачі в Norven Team.",
           "Створи задачу в проєкті … і признач основного виконавця.",
-          "Додай коментар до задачі #… з коротким підсумком обговорення."
+          "Заплануй зустріч у календарі команди та додай підсумок у коментар до задачі #…."
         ],
         "brandColor": "#1E3A8A",
         "composerIcon": "./assets/icon.png",

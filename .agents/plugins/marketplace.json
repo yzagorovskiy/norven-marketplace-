@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "norven-mail",
-      "description": "Пошта Norven (Zimbra): листи, чернетки, вкладення, розмови. OAuth через Norven Team.",
+      "description": "Пошта Norven (Zimbra) і календар команди: листи, чернетки, вкладення, розмови, зустрічі та переговорки. OAuth через Norven Team.",
       "source": {
         "source": "local",
         "path": "./plugins/norven-mail"
@@ -19,7 +19,7 @@
     },
     {
       "name": "norven-organizer",
-      "description": "Органайзер Norven Team: задачі, призначення, коментарі та документи в проєктах.",
+      "description": "Органайзер Norven Team: проєкти, задачі, статуси, призначення, коментарі, документи та календар команди. OAuth через Norven Team.",
       "source": {
         "source": "local",
         "path": "./plugins/norven-organizer"

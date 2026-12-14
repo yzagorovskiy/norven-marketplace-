@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "norven-organizer": {
+      "type": "http",
+      "url": "https://api-team.norven.ua/mcp/organizer"
+    }
+  }
+}

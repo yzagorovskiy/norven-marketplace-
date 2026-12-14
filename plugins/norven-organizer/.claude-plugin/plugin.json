@@ -1,0 +1,12 @@
+{
+  "name": "norven-organizer",
+  "version": "1.2.0",
+  "description": "MCP органайзера Norven Team — проєкти, задачі, статуси, учасники, коментарі, документи, вкладення та календар команди.",
+  "author": {
+    "name": "Norven",
+    "url": "https://team.norven.ua"
+  },
+  "homepage": "https://team.norven.ua",
+  "repository": "https://gitlab.com/ufc5550234/oneplace",
+  "keywords": ["norven", "organizer", "tasks", "calendar", "documents", "mcp"]
+}

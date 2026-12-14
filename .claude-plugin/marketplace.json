@@ -1,0 +1,41 @@
+{
+  "name": "norven-plugins",
+  "owner": {
+    "name": "Norven",
+    "url": "https://team.norven.ua"
+  },
+  "metadata": {
+    "description": "Офіційні MCP-плагіни Norven для Claude та OpenAI/Codex: пошта, календар і органайзер Norven Team.",
+    "version": "1.5.0"
+  },
+  "plugins": [
+    {
+      "name": "norven-mail",
+      "source": "./plugins/norven-mail",
+      "description": "Пошта Norven (Zimbra) і календар команди: листи, чернетки, вкладення, розмови, зустрічі та переговорки. OAuth через Norven Team.",
+      "version": "1.5.0",
+      "author": {
+        "name": "Norven",
+        "url": "https://mail.norven.ua"
+      },
+      "homepage": "https://mail.norven.ua",
+      "repository": "https://gitlab.com/ufc5550234/mail-norven",
+      "keywords": ["norven", "mail", "zimbra", "email", "calendar", "meetings", "mcp"],
+      "category": "Communication"
+    },
+    {
+      "name": "norven-organizer",
+      "source": "./plugins/norven-organizer",
+      "description": "Органайзер Norven Team: проєкти, задачі, статуси, призначення, коментарі, документи та календар команди. OAuth через Norven Team.",
+      "version": "1.2.0",
+      "author": {
+        "name": "Norven",
+        "url": "https://team.norven.ua"
+      },
+      "homepage": "https://team.norven.ua",
+      "repository": "https://gitlab.com/ufc5550234/oneplace",
+      "keywords": ["norven", "organizer", "tasks", "calendar", "documents", "mcp"],
+      "category": "Productivity"
+    }
+  ]
+}

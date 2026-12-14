@@ -7,8 +7,12 @@
       "extensions": {
         "com.openai": {
           "auth": {
-            "type": "api_key",
-            "headerScheme": "bearer"
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationServerBase": "https://api-team.norven.ua",
+            "baseScopes": ["organizer:read", "organizer:write"]
           }
         }
       }

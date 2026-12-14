@@ -1,30 +1,30 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "norven-mail",
-  "version": "1.2.3",
-  "description": "Norven Mail — читання пошти та робота з чернетками через MCP (Streamable HTTP).",
+  "version": "1.5.0",
+  "description": "Norven Mail — пошта (читання, чернетки, вкладення) та календар команди (зустрічі, переговорки, зайнятість) через MCP (Streamable HTTP).",
   "author": {
     "name": "Norven",
     "url": "https://mail.norven.ua"
   },
   "homepage": "https://mail.norven.ua",
   "repository": "https://gitlab.com/ufc5550234/mail-norven",
-  "keywords": ["norven", "mail", "zimbra", "email", "mcp"],
+  "keywords": ["norven", "mail", "zimbra", "email", "calendar", "meetings", "mcp"],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/setup/SKILL.md",
       "interface": {
         "displayName": "Norven Mail",
-        "shortDescription": "Пошта Norven у ChatGPT і Codex",
-        "longDescription": "Підключення до поштової скриньки Norven (https://mail.norven.ua): перегляд листів і папок, розмови, вкладення, чернетки. OAuth через Norven Team (scopes mail:read, mail:draft).",
+        "shortDescription": "Пошта та календар Norven у ChatGPT, Codex і Claude",
+        "longDescription": "Підключення до поштової скриньки Norven (https://mail.norven.ua) та календаря команди: перегляд листів і папок, розмови, вкладення, чернетки, порядок дня, переговорки, зайнятість колег і створення зустрічей (Zoom, кімната, гібрид). OAuth через Norven Team (scopes mail:read, mail:draft, calendar:read, calendar:write).",
         "developerName": "Norven",
         "category": "Communication",
         "capabilities": ["Read", "Write"],
         "websiteURL": "https://mail.norven.ua",
         "defaultPrompt": [
           "Покажи непрочитані листи за останній тиждень у Norven Mail.",
-          "Підготуй чернетку відповіді на останній лист у розмові.",
-          "Знайди у пошті листи з вкладеннями від відправника …"
+          "Який у мене розклад і зустрічі на сьогодні в календарі?",
+          "Підготуй чернетку відповіді на останній лист у розмові."
         ],
         "brandColor": "#E00034",
         "composerIcon": "./assets/icon.png",

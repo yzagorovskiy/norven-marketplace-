@@ -3,24 +3,7 @@
   "mcpServers": {
     "norven-organizer": {
       "type": "streamable-http",
-      "url": "https://api-team.norven.ua/mcp/organizer",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            },
-            "authorizationServerBase": "https://api-team.norven.ua",
-            "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
-            "tokenUrl": "https://api-team.norven.ua/oauth/token",
-            "registrationUrl": "https://api-team.norven.ua/oauth/register",
-            "resource": "https://api-team.norven.ua/mcp/organizer",
-            "baseScopes": ["organizer:read"],
-            "defaultScopes": ["organizer:read", "organizer:write"]
-          }
-        }
-      }
+      "url": "https://api-team.norven.ua/mcp/organizer"
     }
   }
 }

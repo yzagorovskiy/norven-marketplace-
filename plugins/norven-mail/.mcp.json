@@ -2,24 +2,7 @@
   "mcpServers": {
     "norven-mail": {
       "type": "http",
-      "url": "https://mail.norven.ua/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
-            "tokenUrl": "https://api-team.norven.ua/oauth/token",
-            "registrationUrl": "https://api-team.norven.ua/oauth/register",
-            "client": {
-              "mode": "dcr"
-            },
-            "authorizationServerBase": "https://api-team.norven.ua",
-            "resource": "https://mail.norven.ua/mcp",
-            "baseScopes": ["mail:read"],
-            "defaultScopes": ["mail:read", "calendar:read", "calendar:write"]
-          }
-        }
-      }
+      "url": "https://mail.norven.ua/mcp"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "norven-mail",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "Norven Mail — пошта (читання, чернетки, вкладення) та календар команди (зустрічі, переговорки, зайнятість) через MCP.",
   "author": {
     "name": "Norven",

@@ -1,6 +1,6 @@
 {
   "name": "norven-mail",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Norven Mail — пошта (читання, чернетки, вкладення) та календар команди (зустрічі, переговорки, зайнятість) через MCP.",
   "author": {
     "name": "Norven",
@@ -8,5 +8,11 @@
   },
   "homepage": "https://mail.norven.ua",
   "repository": "https://gitlab.com/ufc5550234/mail-norven",
-  "keywords": ["norven", "mail", "zimbra", "email", "calendar", "meetings", "mcp"]
+  "keywords": ["norven", "mail", "zimbra", "email", "calendar", "meetings", "mcp"],
+  "mcpServers": {
+    "norven-mail": {
+      "type": "http",
+      "url": "https://mail.norven.ua/mcp"
+    }
+  }
 }

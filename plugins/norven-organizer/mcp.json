@@ -12,7 +12,12 @@
               "mode": "dcr"
             },
             "authorizationServerBase": "https://api-team.norven.ua",
-            "baseScopes": ["organizer:read", "organizer:write"]
+            "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
+            "tokenUrl": "https://api-team.norven.ua/oauth/token",
+            "registrationUrl": "https://api-team.norven.ua/oauth/register",
+            "resource": "https://api-team.norven.ua/mcp/organizer",
+            "baseScopes": ["organizer:read"],
+            "defaultScopes": ["organizer:read", "organizer:write"]
           }
         }
       }

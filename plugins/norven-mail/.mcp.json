@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "norven-mail": {
-      "type": "http",
-      "url": "https://mail.norven.ua/mcp"
-    }
-  }
-}

@@ -12,7 +12,12 @@
               "mode": "dcr"
             },
             "authorizationServerBase": "https://api-team.norven.ua",
-            "baseScopes": ["mail:read", "calendar:read", "calendar:write"]
+            "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
+            "tokenUrl": "https://api-team.norven.ua/oauth/token",
+            "registrationUrl": "https://api-team.norven.ua/oauth/register",
+            "resource": "https://mail.norven.ua/mcp",
+            "baseScopes": ["mail:read"],
+            "defaultScopes": ["mail:read", "calendar:read", "calendar:write"]
           }
         }
       }

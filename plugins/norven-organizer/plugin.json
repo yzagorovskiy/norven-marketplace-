@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "norven-organizer",
-  "version": "1.2.5",
-  "description": "MCP органайзера Norven Team — проєкти, задачі, статуси, учасники, коментарі, документи, вкладення та календар команди.",
+  "version": "1.3.0",
+  "description": "MCP органайзера Norven Team — проєкти, етапи, рішення, задачі, статуси, учасники, коментарі, документи, вкладення та календар команди.",
   "author": {
     "name": "Norven",
     "url": "https://team.norven.ua"
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Norven Team Organizer",
         "shortDescription": "Задачі, документи та календар Norven Team у ChatGPT, Codex і Claude",
-        "longDescription": "Підключення до MCP органайзера Norven Team: робоче зведення, проєкти та задачі, створення й оновлення задач, статуси, призначення учасників, коментарі, markdown-документи, вкладення та календар команди (зустрічі, переговорки, зайнятість, планування задач). OAuth через Norven Team (scopes organizer:read, organizer:write) або Personal Access Token.",
+        "longDescription": "Підключення до MCP органайзера Norven Team: робоче зведення, проєкти та задачі, етапи й рішення проєкту, створення й оновлення задач, статуси, призначення учасників, коментарі, markdown-документи, вкладення та календар команди (зустрічі, переговорки, зайнятість, планування задач). OAuth через Norven Team (scopes organizer:read, organizer:write) або Personal Access Token.",
         "developerName": "Norven",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],

@@ -3,7 +3,19 @@
   "mcpServers": {
     "norven-organizer": {
       "type": "streamable-http",
-      "url": "https://api-team.norven.ua/mcp/organizer"
+      "url": "https://api-team.norven.ua/mcp/organizer",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationServerBase": "https://api-team.norven.ua",
+            "baseScopes": ["organizer:read", "organizer:write"]
+          }
+        }
+      }
     }
   }
 }

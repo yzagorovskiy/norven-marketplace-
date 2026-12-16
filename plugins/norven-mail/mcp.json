@@ -9,9 +9,12 @@
           "auth": {
             "type": "oauth",
             "client": {
-              "mode": "dcr"
+              "mode": "cimd"
             },
             "authorizationServerBase": "https://api-team.norven.ua",
+            "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
+            "tokenUrl": "https://api-team.norven.ua/oauth/token",
+            "resource": "https://mail.norven.ua/mcp",
             "baseScopes": ["mail:read", "calendar:read", "calendar:write"]
           }
         }

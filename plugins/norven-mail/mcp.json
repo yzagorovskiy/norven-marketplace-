@@ -15,7 +15,7 @@
             "authorizationUrl": "https://api-team.norven.ua/oauth/authorize",
             "tokenUrl": "https://api-team.norven.ua/oauth/token",
             "resource": "https://mail.norven.ua/mcp",
-            "baseScopes": ["mail:read", "calendar:read", "calendar:write"]
+            "baseScopes": ["mail:read", "mail:draft", "calendar:read", "calendar:write"]
           }
         }
       }
